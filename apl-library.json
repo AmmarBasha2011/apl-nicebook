@@ -3,7 +3,7 @@
  "package": "nicebook",
  "version": "1.0.0",
  "title": "مكتبة nicebook للغة APL",
- "description": "مكتبة nicebook للغة APL. كلمات عربية للغة APL تلف حزمة nicebook.",
+ "description": "توليد كتب PDF من ملفات Markdown بأسماء عربية: المكوّنات والمراجع.",
  "entry": "nicebook_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
